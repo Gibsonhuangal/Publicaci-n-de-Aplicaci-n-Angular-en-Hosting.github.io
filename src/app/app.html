@@ -1,0 +1,33 @@
+<div class="d-flex flex-column min-vh-100 bg-light">
+  <header class="bg-primary text-white py-4">
+    <div class="container">
+      <h1 class="h3 mb-0">{{ title() }}</h1>
+    </div>
+  </header>
+
+  <main class="flex-grow-1 py-4">
+    <div class="container">
+      <div class="row g-3 mb-4">
+        <div class="col-md-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h2 class="h6 text-uppercase text-muted mb-3">Estudiante</h2>
+              <p class="mb-0 fs-6"><strong>Gibson Belizario Huangal Briones</strong></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h2 class="h6 text-uppercase text-muted mb-3">Docente</h2>
+              <p class="mb-0 fs-6"><strong>PERCY CRISOLOGO BARDALES</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <router-outlet></router-outlet>
+    </div>
+  </main>
+
+  <app-footer></app-footer>
+</div>
